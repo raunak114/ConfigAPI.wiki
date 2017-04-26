@@ -1,5 +1,5 @@
 
-                                                   ** ConfigAPI**
+                                        ConfigAPI by Raunak114
 Welcome, developer 
 Do you have problems with creating multiple configs? Or do you just not find it neat enough to write so many lines of code, and flood your classes? Do you want an easier way of doing so? Or do you just find the current methods of making configs lacks alot of features? If so, you have come to the right place!
 
