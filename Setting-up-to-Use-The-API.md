@@ -17,7 +17,7 @@ NOTE: You have to instantiate in every class you want to use! The process is sam
 
 EXPERIMENTAL (Not guaranteed to work):
 `private ConfigAPI cAPI = ConfigAPI.instance`
-  NOTE: Don't try doing that in the main class!
+           NOTE: Don't try doing that in the main class!
 
 
 
