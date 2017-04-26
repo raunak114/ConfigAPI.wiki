@@ -4,7 +4,3 @@ There are two types of configs,
 
 A third type will soon be here!
 3) PlayerConfig: Auto-generated, when called a PlayerConfig Folder, is created.(Still TODO).
-
-
-
-##                     Abstract Configs
