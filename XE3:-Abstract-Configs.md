@@ -43,3 +43,19 @@ Create a new class that extends AbstractConfig. And then make it something like 
 `}`
  
 You can make your custom methods inside the class body, for whatever purposes you like, won't go into that right now thou :P. Play with it!
+
+If you noticed, we created a config class, but never initialized it!
+To do that, in your main class, above your onEnable add this:
+`private Example example;`
+After that, inside your onEnable, add this:
+`this.example = new Example(this);`
+What that does, should be pretty obvious, it creates a new Example class and assignes it to the object example.
+After all of that, your main class should somewhat look like this:
+`
+public class MyMainClass extends JavaPlugin{
+    private Example example;
+@Override
+public void onEnable(){
+    this.example = new Example(this);
+}`
+Thats pretty much it! You just created your own custom config within 30 seconds!
