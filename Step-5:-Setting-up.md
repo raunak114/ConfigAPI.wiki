@@ -4,9 +4,13 @@ Please add the following code to your main class.
 
 
 right on the top, just after the class declaration, add this:
+
+
 `private ConfigAPI cAPI;`
 
 After that, below the onDisable, add this:
+
+
 `public void regConfigAPI(){
  if(this.cAPI == null){
             this.cAPI = ConfigAPI.instance;
@@ -14,7 +18,9 @@ After that, below the onDisable, add this:
 }
 `
 
+
 and then, in the onEnable, call this code:
+
 `regConfigAPI();`
 
 You are pretty much done, 
