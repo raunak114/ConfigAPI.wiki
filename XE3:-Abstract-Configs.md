@@ -15,10 +15,11 @@ Creating a One Liner config is a piece of cake, Just use the following syntax:
 You have to use cAPI as the ConfigAPI instance (For info: )
 the name is a string (Obviously). And the BaseFolderName is the name of the BaseFolder, if the BaseFolder is not found, the plugin will make one! Here are Examples:
 
-`private AbstractConfig lol = new AbstractConfig(cAPI, "LOL.yml", "FolderLol"); // here FolderLol is the BaseFolder.
+`private AbstractConfig lol = new AbstractConfig(cAPI, "LOL.yml", "FolderLol"); // here FolderLol is the BaseFolder.`
 
-private AbstractConfig lol = new AbstractConfig(cAPI, "LOLI", "FolderLol"); // here FolderLol is the BaseFolder.
-`
+`private AbstractConfig lol = new AbstractConfig(cAPI, "LOLI", "FolderLol"); // here FolderLol is the BaseFolder.`
+
+
 **NOTE:** The name need not end with .yml, but it is a good practice to do so, if it doesn't end with .yml, the plugin will simply add the .yml to the name. (Just telling these to stop people to bothering about adding a .yml to a string  )
 
 ## Custom Class
