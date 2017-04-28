@@ -19,7 +19,7 @@ the name is a string (Obviously). And the BaseFolderName is the name of the Base
 
 private AbstractConfig lol = new AbstractConfig(cAPI, "LOLI", "FolderLol"); // here FolderLol is the BaseFolder.
 `
-**NOTE:** The name need not end with .yml, but it is a good practice to do so, if it doesn't end with .yml, the plugin will simply add the .yml to the name. (Just telling these to stop people to bothering about adding a .yml to a string 👍 )
+**NOTE:** The name need not end with .yml, but it is a good practice to do so, if it doesn't end with .yml, the plugin will simply add the .yml to the name. (Just telling these to stop people to bothering about adding a .yml to a string  )
 
 ## Custom Class
 
@@ -30,15 +30,15 @@ Method of creation:
 
 Create a new class that extends AbstractConfig. And then make it something like this:
 
-`package com.raunak114.files;
+`package com.raunak114.files;`
 
-import com.raunak114.main.ConfigAPI;
+`import com.raunak114.main.ConfigAPI;`
 
-public class Example extends AbstractConfig{
-    public Example(ConfigAPI configuration){
-        super(configuration, "Example.yml", "ConfigAPI");
-//Example.yml will be created inside the BaseFolder ConfigAPI.
-    }
-}`
+`public class Example extends AbstractConfig{`
+`    public Example(ConfigAPI configuration){`
+ `       super(configuration, "Example.yml", "ConfigAPI");`
+`//Example.yml will be created inside the BaseFolder ConfigAPI.`
+    `}`
+`}`
  
 You can make your custom methods inside the class body, for whatever purposes you like, won't go into that right now thou :P. Play with it!
