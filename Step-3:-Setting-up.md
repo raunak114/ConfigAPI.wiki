@@ -29,3 +29,5 @@ Now I'll tell you what you did, and how to use the API.
 You created an instance of ConfigAPI called cAPI, might be using "cAPI" or "configapi" in some places in a few methods or to access methods, this is just for that.
 
 Well, you registered the instance for your Main class (The one which extends javaplugin), for the other classes, please use the same code :) 
+
+**EXPERIMENTAL** (Not guaranteed to work): private ConfigAPI cAPI = ConfigAPI.instance NOTE: Don't try doing that in the main class!
