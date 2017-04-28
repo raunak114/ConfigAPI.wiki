@@ -4,4 +4,4 @@ There are two types of configs,
 
 Still in Beta:
 
-3) PlayerConfig: Auto-generated, when called a PlayerConfig Folder, is created.(Still TODO).
+3) PlayerConfig: Auto-generated, when called a PlayerConfig Folder, is created.
