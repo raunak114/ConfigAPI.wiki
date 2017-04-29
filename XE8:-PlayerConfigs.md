@@ -1,4 +1,4 @@
-This type of course fig is created in a SubFolder which is defined by you.
+This type of config is created in a SubFolder which is defined by you.
 It creates one config per player, so you can store all kinds of wiered player data, with a blink of your eyes.
 It adds some custom grouped methods (using these will affect all the configs in the player config directory).
 
