@@ -34,7 +34,7 @@ Well, you registered the instance for your Main class (The one which extends jav
 
 
 
-ALL OF THE ABOVE IS OUTDATED: If you read the must read at the top of the configapi page, all thi is now unnceccary, heres what the must read says:
+**ALL OF THE ABOVE IS OUTDATED:** If you read the must read at the top of the configapi page, all thi is now unnceccary, heres what the must read says:
 
 
 "You no longer need to instantiate configapi, instead, just pass an instance of your main class, if you dont know what that means, google it, because this will be a busy week for me! And it would be hard to make a tutorial :(. Will my best to get it up asap...
