@@ -9,7 +9,7 @@ To make one of these bad boys, Please Choose one of the following methods:
 
 Creating a One Liner config is a piece of cake, Just use the following syntax:
 
-`private AbstractConfig NameHerePLZ = new AbstractConfig(<ConfigAPI instance>, <name>, <BaseFolderName>);`
+`private AbstractConfig NameHerePLZ = new AbstractConfig(<Mainclass instance>, <name>, <BaseFolderName>);`
 
 
 You have to use cAPI as the ConfigAPI instance (For info: )
@@ -36,7 +36,7 @@ Create a new class that extends AbstractConfig. And then make it something like 
 `import com.raunak114.main.ConfigAPI;`
 
 `public class Example extends AbstractConfig{`
-`    public Example(ConfigAPI configuration){`
+`    public Example(<yourmainclass> configuration){`
  `       super(configuration, "Example.yml", "ConfigAPI");`
 `//Example.yml will be created inside the BaseFolder ConfigAPI.`
     `}`
